@@ -19,7 +19,7 @@ Merrill had friends in Prishtina who had been urging him to come and work from t
 
 ## Spring 2026: two months in Prishtina
 
-Merrill arrived in early April 2026 and stayed through early June. He ran the shareholder business from Prishtina, including the May 2026 vote to put $5,000 of KmikeyM's shareholder fund into Dead Internet Theory, a series of in-person retro cyber-café events in Los Angeles. He noted in the proposal that he would be in Kosovo through early June and could not attend the event himself (see [[List of Votes]]).
+Merrill arrived in early April 2026 and stayed through early June. He ran the shareholder business from Prishtina, including the May 2026 vote to put $5,000 of KmikeyM's shareholder fund into [[Dead Internet Theory]], a series of in-person retro cyber-café events in Los Angeles. He noted in the proposal that he would be in Kosovo through early June and could not attend the event himself (see [[List of Votes]]).
 
 He also found his way into Kosovo's open-source community, which centers on FLOSSK (Free Libre Open Source Software Kosova) and the Prishtina Hackerspace. In May he helped organize **Trash, Please**, a weekend civic hackathon about understanding the trash infrastructure of Prishtina, with parts built around free European satellite imagery (the code is on GitHub: [kmikeym/trash](https://github.com/kmikeym/trash)).
 

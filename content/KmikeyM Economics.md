@@ -22,7 +22,7 @@ On occasion, shareholders have **voted to grant [[Mike Merrill]] shares to sell*
 
 Proceeds tied to the project's primary share base are held in a dedicated account rather than spent freely on personal expenses, and the **treasury is deliberately kept high enough to cover all deposits**, meaning the project maintains the funds to honor what shareholders have put in.
 
-A recent and notable departure from pure cash-holding: shareholders **voted to invest in DIT.** This marks a new step toward putting treasury funds to work, taken while keeping the reserve high enough to remain fully backed.
+A recent and notable departure from pure cash-holding: shareholders **[[Dead Internet Theory|voted to invest in DIT]].** This marks a new step toward putting treasury funds to work, taken while keeping the reserve high enough to remain fully backed.
 
 ## Cost structure
 
