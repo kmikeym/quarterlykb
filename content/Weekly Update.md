@@ -7,6 +7,20 @@ tags:
 
 The Weekly Update is the once-a-week note on [[KmikeyM]]: what the market did, and what is coming up. It is written for shareholders, runs newest first, and covers one ISO week (Monday to Sunday). For what [[Mike Merrill]] is doing today, see the [[Daily Agenda]].
 
+## Week 48: Nov 23 to 29, 2026
+
+Four different people bought shares this week, four trades across six days, which is the most buyers in a week since early October. Seven and a third shares and about thirty-three dollars between them, so nothing large, just more hands than usual. All four went through at $4.47, same as the last update, where the price has sat for seventeen days now. Underneath that, the cheapest shares on offer have gone from nine a week ago to one and a half. The bid side has not budged in three weeks and the gap between the two sides is seventeen cents, still the narrowest it has been.
+
+The Platonic Kink vote closes Monday morning, 86% yes so far with 42 shareholders voting 7,587 shares. The slides from Saturday's Special Assembly, a live Q&A on the vote, are [online](https://demos.quarterly.systems/special-meeting/). Mike flies back to the US at the end of the week.
+
+**Monday, Nov 30. Platonic Kink Vote Closes.** Should KmikeyM produce a dating game where shareholders suggest and vet dates for a fellow shareholder? [Vote](https://vote.kmikeym.com/k5m/questions/184).
+
+**Tuesday, Dec 1. November MIKE Numbers.** Six indicators, a full month in Bangkok. [mike.quarterly.systems](https://mike.quarterly.systems)
+
+**Friday, Dec 4. Mike Flies to US.** Bangkok to San Francisco by way of Hong Kong, after five weeks away. See the [[Daily Agenda]].
+
+**Tuesday, Dec 8. [[Shareholder Poker]].** Monthly, 2nd Tuesday, 7pm PT. [RSVP](https://poker.kmikeym.com).
+
 ## Week 47: Nov 16 to 22, 2026
 
 One trade this week. Two and a third shares, about ten dollars, on Monday. It went through at $4.47, which is where the price has sat for ten days now. The offers have not moved either: $4.30 if you are selling, $4.47 if you are buying, the same seventeen cents as last week. For scale, October moved 237 shares and November has done 13.
