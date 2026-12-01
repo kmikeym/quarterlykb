@@ -728,6 +728,9 @@ Unlike the votes above, **these pages are fully public.** Anyone can read the pr
 - ✓ **[On-Camera Performance Training](https://vote.kmikeym.com/k5m/questions/183)** · June 2026 · **Yes** (91%)  
   Engaging a filmmaker and performer Mike has known for twenty years for four on-camera coaching sessions, paid in shares at half his usual rate.
   *Done.* Four lessons with AC Dickson. Super helpful with Gumdemo pre-production and working on my 2026 Shareholder Summit keynote.
+- ○ **[Platonic Kink](https://vote.kmikeym.com/k5m/questions/184)** · November 2026 · **Yes** (86%)  
+  A shareholder dating game: shareholders suggest and vet dates for a fellow shareholder, who goes on them and reports back anonymously, and the shareholders vote on how it is going. One season of ten dates. The reverse of the 2012 arrangement; see [[Shareholder Control of Romantic Relationships]].
+  *Still open.* The season has not started yet.
 
 
 ## About the record

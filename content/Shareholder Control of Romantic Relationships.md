@@ -69,6 +69,14 @@ The relationship that this thread governed ended four and a half years after sha
 
 Merrill's former partner is referred to here by role rather than by name, at her request.
 
+## The same game, the other way around, 2026
+
+In November 2026 Merrill proposed reversing the arrangement. In **Platonic Kink**, a fellow shareholder is the one dating, and the shareholders help: they suggest and vet her dates, she goes on them and reports back in anonymous reports only shareholders can read, and they vote their approval on what she reports. She earns shares for each date she reports, paid when the season ends. Dates she recruits herself must become shareholders too.
+
+The proposal answered the criticism above directly. Merrill wrote that his partner had lived with the results of the votes and always shared him with a thousand other shareholders. This time the person dating is a shareholder first, and asked for the game.
+
+**[Vote 184](https://vote.kmikeym.com/k5m/questions/184)** closed on November 30, 2026 and passed with **86%** yes, with 7,989 shares voting. The first season is ten dates. The candidate is not named on this wiki.
+
 ## See also
 
 - [[Votes]]
@@ -78,4 +86,6 @@ Merrill's former partner is referred to here by role rather than by name, at her
 
 ## External links
 
+- [Platonic Kink, the announcement, news.kmikeym.com](https://news.kmikeym.com/platonic-kink/)
+- [I Like to Watch: how K5M.bot will judge the dates, k5m.bot](https://k5m.bot/blog/i-like-to-watch)
 - [Outsiders Can Judge Couples, Not Predict Chemistry (KmikeyM Working Paper No. 1), k5m.bot/papers/good-match](https://k5m.bot/papers/good-match)
