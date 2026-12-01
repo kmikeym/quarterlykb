@@ -14,9 +14,9 @@ This page carries the current readings so they can be read here, and so question
 
 ## The short answer
 
-**As of October 2026: health back near baseline after two long-haul flights, wealth down again on one-time travel, social reach steady under a new method, and productivity unchanged.**
+**As of November 2026: a heads-down work month. Productivity rose for the first time in three months, media hit its lowest reading on record, health dipped on low exercise, and wealth took a smaller step down than recent months.**
 
-Health fell from 110.1 to 101.9. Fitness and recovery stayed strong; sleep was the drag, with its consistency score at the floor. The wealth index fell 5.8%, again mostly travel, and part of October's spending lands in next month's row because the index counts cash when it leaves. Social Capital moved to a new method this month (SCI 2.0, see below); on the new method it rose slightly. Productivity was unchanged for the third month, and media dropped from 15 points to 12.
+Productivity rose from 93.75 to 95.00 as tracked hours climbed from 124.6 to 163.7. Media fell to 1 point (one film, no books), the lowest month on record. Health fell from 101.9 to 96.8: sleep improved, but exercise minutes ran well below baseline. The wealth index fell from 135.4 to 132.8, and about a point of that is October's card spending paid in November, as the October note flagged. Knowledge grew by 362 notes, above baseline, and social reach edged up.
 
 If you want the evidence for that sentence, it is the table below, and the charts are at [mike.quarterly.systems](https://mike.quarterly.systems).
 
@@ -28,30 +28,30 @@ They are modeled loosely on a central bank's data service. Each is an index wher
 
 ## Current readings
 
-**As of the November 2026 release, reporting October 2026 actuals.**
+**As of the December 2026 release, reporting November 2026 actuals.**
 
-The dates are worth stating plainly, because the two are always one month apart. The indicators publish on a **release lag**: a release dated November reports October's numbers, the same way most economic data works. When this page says "as of the November release," the life being measured is October's.
+The dates are worth stating plainly, because the two are always one month apart. The indicators publish on a **release lag**: a release dated December reports November's numbers, the same way most economic data works. When this page says "as of the December release," the life being measured is November's.
 
 | Indicator | Reading | What it says |
 |---|---|---|
-| **PHI** Personal Health | **101.9** | Down from September's 110.1, back near baseline. Fitness and recovery were strong. Sleep was soft, with its consistency score at the floor (the true value is lower) after two long-haul flights. |
-| **PWI** Personal Wealth | **135.4** | Down 5.8% from 143.8. Most of the step down is one-time travel; the rest is the same steady drift as August and September. Fixed costs remain structurally low. Part of October's card spending, including some of the trip, was paid in early November and lands in the next row. |
-| **SCI** Social Capital | **105.98** | First release under SCI 2.0. October recomputed on the new method reads 105.53, so the month-on-month move is a small rise. The old index is still published as SCI Classic. |
-| **PPI** Personal Productivity | **93.75** | All 31 days tracked. The pulse score held at 75 for the third month while tracked hours fell from 141 to 125. |
-| **KBER** Knowledge Base Expansion | **18,820 notes** | Organic growth of 206 notes, below the roughly 250-a-month baseline. |
-| **LMV** Longform Media Velocity | **12 points** | Nine films and one book, down from 15 in September. |
+| **PHI** Personal Health | **96.8** | Down from October's 101.9, near baseline. Recovery and fitness were strong and sleep improved from October; activity was soft, with exercise minutes well below baseline. |
+| **PWI** Personal Wealth | **132.8** | Down from 135.4, a smaller step than recent months. About a point of it is October's card spending, including the last of the trip, paid in November as flagged last month. Fixed costs remain structurally low. |
+| **SCI** Social Capital | **106.34** | Up from 105.98. Second monthly release under SCI 2.0. |
+| **PPI** Personal Productivity | **95.00** | All 30 days tracked. The pulse score rose to 76 after three months at 75, and tracked hours rose from 124.6 to 163.7. |
+| **KBER** Knowledge Base Expansion | **19,182 notes** | Growth of 362 notes, above the roughly 250-a-month baseline. |
+| **LMV** Longform Media Velocity | **1 point** | One film and no books, the lowest month on record. A heavy work month. |
 
 Charts, history and prior months: **[mike.quarterly.systems](https://mike.quarterly.systems)**.
 
 ## How to read the notes, not just the numbers
 
-Four of the six readings above need their note to be read correctly. PWI's drop is mostly a one-time travel cost, not a change in how money comes in or goes out, and because the index is cash-basis some of October's spending shows up in November's row. SCI changed method this month, so 105.98 should be compared with October's recomputed 105.53, not with the 101.23 published under the old method. PHI's sleep component is at its floor, so the true sleep reading is lower than the score shows. KBER's level still reflects July's one-time file migration, not a person learning faster.
+Three of the six readings above need their note to be read correctly. PWI is cash-basis, so about a point of November's drop is October's spending, paid when the card bill came due; on a spending basis November fell less. LMV's record low reflects a heavy work month, not a change in habit. KBER's level still reflects July's one-time file migration, not a person learning faster. SCI moved to a new method in the November release, so compare its readings with the SCI 2.0 series, not with SCI Classic.
 
 **SCI 2.0.** Each platform is now measured against its own starting point before it is weighted, so growth on a smaller platform shows up in the index instead of being swamped by the largest one. The old calculation continues as SCI Classic on the dashboard, so neither history is lost.
 
 This is the normal condition rather than an unusual month. A measure of one person's life picks up moves, job changes, injuries and software migrations, and none of those are trends. **The published note is where a distortion gets disclosed**, so a reading without its note is only half the observation.
 
-The indicators also do not aggregate into a single score, deliberately. There is no "MIKE number." Health, wealth, productivity, knowledge, social reach and media consumption move independently, and collapsing them would hide exactly the thing a shareholder is trying to see. October is the case for that: health and wealth both down, productivity flat, social reach up slightly.
+The indicators also do not aggregate into a single score, deliberately. There is no "MIKE number." Health, wealth, productivity, knowledge, social reach and media consumption move independently, and collapsing them would hide exactly the thing a shareholder is trying to see. November is the case for that: productivity and knowledge both up, health and media both down.
 
 ## Cadence
 
