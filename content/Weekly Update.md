@@ -7,6 +7,20 @@ tags:
 
 The Weekly Update is the once-a-week note on [[KmikeyM]]: what the market did, and what is coming up. It is written for shareholders, runs newest first, and covers one ISO week (Monday to Sunday). For what [[Mike Merrill]] is doing today, see the [[Daily Agenda]].
 
+## Week 49: Nov 30 to Dec 6, 2026
+
+One person bought shares on Tuesday, a single order that filled in two pieces in the same second, just under six shares for about $26. It cleared the cheapest offer out completely and then went a cent higher for the rest, so the cheapest share on the site today is $4.48 rather than $4.47. The last update still reads $4.47, which is the strange part: the two halves of that one purchase got recorded in the order that makes the site show a one cent drop, and nobody sold lower. Underneath, nothing has moved in four weeks, the same eleven or so shares waiting between $4.00 and $4.30, and the gap between the two sides is eighteen cents now.
+
+Platonic Kink [passed on Monday](https://vote.kmikeym.com/k5m/questions/184), 86% yes, with 7,989 shares voted. Mike is back in the US after five weeks in Bangkok.
+
+**Monday, Dec 7. Mike Is in Portland.** In town through Friday. See the [[Daily Agenda]].
+
+**Tuesday, Dec 8. [[Shareholder Poker]].** Monthly, 2nd Tuesday, 7pm PT. [RSVP](https://poker.kmikeym.com).
+
+**Friday, Dec 11. Mike Flies to Burbank.** Portland to Burbank, in the afternoon. See the [[Daily Agenda]].
+
+**Wednesday, Dec 23. Festivus and the Annual After-Action Review.** Grievances, out loud, both directions. The market closes that evening and reopens the first Monday of January. [kmikeym.com](https://kmikeym.com)
+
 ## Week 48: Nov 23 to 29, 2026
 
 Four different people bought shares this week, four trades across six days, which is the most buyers in a week since early October. Seven and a third shares and about thirty-three dollars between them, so nothing large, just more hands than usual. All four went through at $4.47, same as the last update, where the price has sat for seventeen days now. Underneath that, the cheapest shares on offer have gone from nine a week ago to one and a half. The bid side has not budged in three weeks and the gap between the two sides is seventeen cents, still the narrowest it has been.
