@@ -6,7 +6,7 @@ tags:
   - platform
 ---
 
-Build Week is [[KmikeyM]]'s annual platform development sprint: a time-boxed run of three to five working days in which Mike Merrill and developer Aaron Parecki work through the year's accumulated feature requests for kmikeym.com and vote.kmikeym.com, ship a batch of improvements, and announce them to shareholders. It is one of the project's recurring institutions alongside the Shareholder Summit and [[Shareholder Poker]], and much of what this wiki documents (fractional shares, [[Memberships]], Policy Votes, the share wall) first shipped during one.
+Build Week is [[KmikeyM]]'s annual platform development sprint: a time-boxed run, usually three to five working days (the 2026 edition was one), in which Mike Merrill and developer Aaron Parecki work through the year's accumulated feature requests for kmikeym.com and vote.kmikeym.com, ship a batch of improvements, and announce them to shareholders. It is one of the project's recurring institutions alongside the Shareholder Summit and [[Shareholder Poker]], and much of what this wiki documents (fractional shares, [[Memberships]], Policy Votes, the share wall) first shipped during one.
 
 ## How it works
 
