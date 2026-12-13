@@ -8,6 +8,21 @@ tags:
 The Daily Agenda is [[Mike Merrill]]'s public day sheet: a headline and a few bullets, published most mornings, saying what he is actually working on that day. This is the page to check when you want to know what Mike is doing today, or what he was up to earlier in the week. It is written for [[KmikeyM]] shareholders, runs newest first, and carries a rolling seven days.
 
 **If there is no entry for today, none has been published yet.** Nothing here is backfilled, guessed, or carried forward from an earlier day. A missing day means the day's agenda was never set, which is itself worth knowing.
+### 2026-12-13: Getting the new KmikeyM site ready to launch
+
+- I'm getting v2, the new KmikeyM site, ready to launch. The switch is close, and I'll post the date here when it's set.
+- The next shareholder vote follows the launch.
+- Today I'm rewriting the trading page on the new site to call offers limit orders, which is what they are.
+- On Sundays I close the week and plan the next. Client work starts tomorrow, and I'm getting ready.
+- I hope to get to the gym again today.
+
+Yesterday:
+- Who Killed Santa, the holiday game I'm building for a video call, has an address: [xmas.quarterly.systems](https://xmas.quarterly.systems/). I played it through again and I'm still fine-tuning it.
+- K5M.bot published "Taking Mike Private," a report on what it would take to buy out every share: about $161,000 at $6.50 a share, plus a 50% quorum that no vote has reached. The record is 40%.
+- I spent the evening with [Jona](https://kmikeym.com/users/5) and [Claire](https://kmikeym.com/users/18), longtime shareholders.
+- I had the intro call with the podcast, and we set a recording date for later this month.
+- I got to the gym.
+
 ### 2026-12-12: Launch day for the new KmikeyM site
 
 - The new KmikeyM site switches over today. Once it's live, I'll check every page.
