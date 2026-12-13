@@ -7,6 +7,18 @@ tags:
 
 The Weekly Update is the once-a-week note on [[KmikeyM]]: what the market did, and what is coming up. It is written for shareholders, runs newest first, and covers one ISO week (Monday to Sunday). For what [[Mike Merrill]] is doing today, see the [[Daily Agenda]].
 
+## Week 50: Dec 7 to Dec 13, 2026
+
+Nobody bought or sold a share this week, the first completely quiet week since this update started keeping count. The last update is still $4.47, from December 1. The offers moved instead: 107 more shares went up for sale, at $4.47, $4.59, $4.69 and $4.76. The 25 at $4.47 sit under last week's cheapest offer, so a share costs a cent less today than last Sunday without a single trade. The buy side hasn't moved a share in five weeks, about eleven shares waiting between $4.00 and $4.30, and the gap between the two sides is back to seventeen cents.
+
+Mike flew to Burbank on Friday. The next ten days are the last ten days of trading in 2026.
+
+**Wednesday, Dec 23. Festivus and the Annual After-Action Review.** Grievances, out loud, both directions. The market closes at 5pm that evening. [kmikeym.com](https://kmikeym.com)
+
+**Friday, Jan 1. December MIKE Numbers.** Six indicators, the last month of the year. [mike.quarterly.systems](https://mike.quarterly.systems)
+
+**Monday, Jan 4. The Market Reopens.** First Monday of January, after ten days shut. [kmikeym.com](https://kmikeym.com)
+
 ## Week 49: Nov 30 to Dec 6, 2026
 
 One person bought shares on Tuesday, a single order that filled in two pieces in the same second, just under six shares for about $26. It cleared the cheapest offer out completely and then went a cent higher for the rest, so the cheapest share on the site today is $4.48 rather than $4.47. The last update still reads $4.47, which is the strange part: the two halves of that one purchase got recorded in the order that makes the site show a one cent drop, and nobody sold lower. Underneath, nothing has moved in four weeks, the same eleven or so shares waiting between $4.00 and $4.30, and the gap between the two sides is eighteen cents now.
