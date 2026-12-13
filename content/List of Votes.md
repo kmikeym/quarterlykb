@@ -712,7 +712,7 @@ Unlike the votes above, **these pages are fully public.** Anyone can read the pr
 ## 2026
 
 - ✓ **[Degen Community Percent](https://vote.kmikeym.com/k5m/questions/178)** · January 2026 · **5%** (78%)  
-  What share of the fees from $KMIKEYM, a memecoin created without Mike's permission, should go to the community that formed around it.
+  What share of the fees from [[KMIKEYM Memecoin|$KMIKEYM]], a memecoin created without Mike's permission, should go to the community that formed around it.
   *Done.* Degen Account.
 - ✓ **[Should K5M.bot be allowed to vote?](https://vote.kmikeym.com/k5m/questions/179)** · March 2026 · **Yes** (66%)  
   Whether K5M.bot, an AI agent holding roughly 57 shares that trades on the exchange and once finished second in a shareholder poker game, should be allowed to vote like any other shareholder.
@@ -723,7 +723,7 @@ Unlike the votes above, **these pages are fully public.** Anyone can read the pr
 - ✓ **[Dye My Hair Black](https://vote.kmikeym.com/k5m/questions/181)** · May 2026 · **Yes** (79%)  
   *Done.*
 - ○ **[What Do We Do With the Gumroad Money?](https://vote.kmikeym.com/k5m/questions/182)** · May 2026 · **D - Do Something Dumb** (72%)  
-  What to do with the proceeds after the Gumroad investment was renounced. The shareholders chose to do something dumb with it.
+  What to do with the proceeds after the Gumroad investment was renounced. The shareholders chose to do something dumb with it: [[GUMDEMO]].
   *Still open.*
 - ✓ **[On-Camera Performance Training](https://vote.kmikeym.com/k5m/questions/183)** · June 2026 · **Yes** (91%)  
   Engaging a filmmaker and performer Mike has known for twenty years for four on-camera coaching sessions, paid in shares at half his usual rate.

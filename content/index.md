@@ -43,6 +43,7 @@ Since 2008, [[Mike Merrill]] has sold shares of himself to the public, giving sh
 - [[The New Opportunity Vote]] -- The blind vote that launched [[Chroma]]
 - [[The Privacy and Governance Vote]] -- The 2025 framework for handling confidential projects
 - [[Dead Internet Theory]] -- 2026: the shareholders put $5,000 into Paizley Lee's touring LAN party
+- [[KMIKEYM Memecoin|$KMIKEYM]] -- 2026: a stranger's memecoin, and the Degen Account the shareholders made from it
 - [[Politics]] -- A decade of votes: Democrat to Republican to the DSA
 
 ### Community
@@ -60,6 +61,7 @@ Since 2008, [[Mike Merrill]] has sold shares of himself to the public, giving sh
 - [[Portland Sportsman]] -- Independent sports blog (2009-2014)
 - [[3 Minute Review]] -- The daily micro-podcast, 1,211 episodes across six years
 - [[Snacker.News]] -- Filings from the snack economy, a KmikeyM property since 2016
+- [[GUMDEMO]] -- 2026: $350 of returned Gumroad money, spent on chewing gum by shareholder vote
 
 ### People
 - [[Joshua Davis]] -- The WIRED writer whose 2013 feature made KmikeyM known beyond Portland
