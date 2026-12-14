@@ -8,6 +8,18 @@ tags:
 The Daily Agenda is [[Mike Merrill]]'s public day sheet: a headline and a few bullets, published most mornings, saying what he is actually working on that day. This is the page to check when you want to know what Mike is doing today, or what he was up to earlier in the week. It is written for [[KmikeyM]] shareholders, runs newest first, and carries a rolling seven days.
 
 **If there is no entry for today, none has been published yet.** Nothing here is backfilled, guessed, or carried forward from an earlier day. A missing day means the day's agenda was never set, which is itself worth knowing.
+### 2026-12-14: Client work starts today
+
+- Client work starts this afternoon. It's the first day, so I'm there to learn how the office runs.
+- Who Killed Santa, the holiday game, opens tomorrow at [xmas.quarterly.systems](https://xmas.quarterly.systems/).
+- I'm still getting v2, the new KmikeyM site, ready to launch. I'll post the date here when it's set, and the next shareholder vote follows it.
+- I hope to get to the gym before work.
+
+Yesterday:
+- Two new pages went up on the KmikeyM wiki: one on the [$KMIKEYM memecoin](https://base.quarterly.systems/KMIKEYM-Memecoin) and one on [GUMDEMO](https://base.quarterly.systems/GUMDEMO).
+- Who Killed Santa got a front page and a page of instructions for whoever hosts the call.
+- I planned the week, and rebuilt how I post: fewer posts, more of them in my own words.
+
 ### 2026-12-13: Getting the new KmikeyM site ready to launch
 
 - I'm getting v2, the new KmikeyM site, ready to launch. The switch is close, and I'll post the date here when it's set.
