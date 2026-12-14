@@ -14,7 +14,7 @@ const config: QuartzConfig = {
     enablePopovers: true,
     analytics: null,
     locale: "en-US",
-    baseUrl: "wiki.kmikeym.com",
+    baseUrl: "base.quarterly.systems",
     ignorePatterns: ["private", "templates", ".obsidian", "drafts", "**/.DS_Store"],
     defaultDateType: "modified",
     theme: {
