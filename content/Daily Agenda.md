@@ -11,9 +11,9 @@ The Daily Agenda is [[Mike Merrill]]'s public day sheet: a headline and a few bu
 ### 2026-12-15: The new KmikeyM site launches tomorrow
 
 - v2, the new KmikeyM site, launches tomorrow morning. Aaron makes the switch. 🤞
-- Today I'm checking what the switch could break, starting with the Discord bot that confirms who's a shareholder.
+- Today I'm checking what the switch could break.
 - The next shareholder vote goes up once the new site is live.
-- Who Killed Santa, the holiday game, opens tonight at [xmas.quarterly.systems](https://xmas.quarterly.systems/).
+- Who Killed Santa, the holiday game, was set to open tonight at [xmas.quarterly.systems](https://xmas.quarterly.systems/). It's broken and not playable right now.
 - The rest of the day is client work.
 
 Yesterday:
