@@ -261,7 +261,8 @@ Binary proposals on kmikeym.com, running from 2008 to 2021. Shareholders approve
 - ✗ **[A Fine Magazine, But To What End?](https://kmikeym.com/questions/88)** · June 2015 · **29% yes**  
   Whether to keep a near-complete archive of Monocle magazine, acquired free from Shareholder #3 in exchange for storing it. Mike admitted he never went back to old issues. Rejected.
 
-- ✓ **[Understanding Jason Bateman](https://kmikeym.com/questions/89)** · October 2015 · **97% yes**
+- ✓ **[Understanding Jason Bateman](https://kmikeym.com/questions/89)** · October 2015 · **97% yes**  
+  Proposed a year after Fox Searchlight announced a film of the KmikeyM story, with Jason Bateman to direct and star. See [[KmikeyM in Hollywood]].
 
 - ✓ **[New Sartorial System](https://kmikeym.com/questions/90)** · November 2015 · **86% yes**  
   Removing all clothing restrictions in order to research a new sartorial system, after Brooks Brothers discontinued Black Fleece and the Red Fleece buttons kept falling off. The formal end of the Brooks Brothers era. No new system was ever established.

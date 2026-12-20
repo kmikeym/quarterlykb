@@ -30,7 +30,7 @@ In 2013, a feature in WIRED quadrupled the shareholder count to over 500. That s
 
 ### Hollywood interest (2014-2019)
 
-In 2014, Fox Searchlight and actor/director Jason Bateman optioned Merrill's life rights for a potential feature film. In 2019, Amazon developed "JNNA," a series based on the KmikeyM concept, through Sony Pictures Television.
+In 2014, Fox Searchlight and actor/director Jason Bateman optioned Merrill's life rights for a potential feature film. In 2019, Amazon developed "JNNA," a series based on the KmikeyM concept, through Sony Pictures Television. See [[KmikeyM in Hollywood]].
 
 ### Hostile takeover and AI era (2022-2026)
 
@@ -58,7 +58,7 @@ Most share activity is trading between shareholders rather than sales by KmikeyM
 
 The platform has hosted hundreds of proposals. Several attracted outside attention:
 
-- **[[The Vasectomy Vote]]** (2008): Shareholders rejected a proposal for Merrill to get a vasectomy, 456 to 387. The vote became the platform's most widely covered moment, though the coverage came five years later, when *WIRED* profiled the project in 2013.
+- **[[The Vasectomy Vote]]** (2008): Shareholders narrowly rejected a proposal for Merrill to get a vasectomy, with 46% voting yes. The vote became the platform's most widely covered moment, though the coverage came five years later, when *WIRED* profiled the project in 2013.
 - **Vegetarian diet**: Approved. Merrill adopted a vegetarian diet by shareholder mandate.
 - **Register Republican**: Approved. Merrill, who had not previously been a Republican, changed his party registration.
 - **Polyphasic sleep**: Approved, then abandoned after Merrill found the schedule unsustainable.

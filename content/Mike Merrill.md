@@ -31,11 +31,13 @@ On November 4, 2003, Merrill first recorded the idea that would become [[KmikeyM
 
 In 2013, after a WIRED feature brought the KmikeyM shareholder count past 500, Merrill quit Panic and co-founded [[Chroma]] with Marcus Estes. The decision to leave Panic was made by shareholder vote. Chroma was accepted into the Nike+ Accelerator, later launched Chroma Fund, and became the first company to register a legal security on a blockchain.
 
+In 2014, Fox Searchlight optioned his life rights for a film with Jason Bateman (see [[KmikeyM in Hollywood]]).
+
 ### Los Angeles (2017-2024)
 
 In 2017, Merrill moved to Los Angeles. He did not put the move to a shareholder vote, and his approval rating on KmikeyM crashed to 34%. He worked at Sandwich Video, a production company, in a role he described as "Major Domo."
 
-During the LA period, Fox Searchlight optioned his life rights. Amazon later developed "JNNA," a series based on the KmikeyM concept.
+During the LA period, in 2019, Amazon developed "JNNA," a series based on the KmikeyM concept.
 
 ### McDonald's, Vibes, and AI agents (2025-2026)
 

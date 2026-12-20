@@ -23,7 +23,7 @@ See [[Press and Media Coverage]] for the full record.
 
 Fox Searchlight acquired the article in 2014 as a starring and directing vehicle for Jason Bateman under the working title *IPO Man*. The option was not exercised and lapsed in 2016. No film was made.
 
-This is the closest KmikeyM has come to a screen adaptation.
+For the full story, and the Amazon series that followed in 2019, see [[KmikeyM in Hollywood]].
 
 ## Who he is
 
