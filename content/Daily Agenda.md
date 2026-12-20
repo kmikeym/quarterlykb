@@ -9,9 +9,9 @@ The Daily Agenda is [[Mike Merrill]]'s public day sheet: a headline and a few bu
 
 **If there is no entry for today, none has been published yet.** Nothing here is backfilled, guessed, or carried forward from an earlier day. A missing day means the day's agenda was never set, which is itself worth knowing.
 
-### 2026-12-20: The Linux vote
+### 2026-12-20: Checking the new site
 
-- The next shareholder vote goes up on the new site today: which Linux should I put on my old MacBook?
+- The Linux vote isn't going up today. I'm holding it until some other things are settled.
 - The new KmikeyM site is getting a full check this weekend, page by page, on phone and desktop screens. Fixes go live once Aaron puts them up.
 - On Sundays I close the week and plan the next.
 - I hope to get to the gym this morning.
