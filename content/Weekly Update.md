@@ -7,17 +7,25 @@ tags:
 
 The Weekly Update is the once-a-week note on [[KmikeyM]]: what the market did, and what is coming up. It is written for shareholders, runs newest first, and covers one ISO week (Monday to Sunday). For what [[Mike Merrill]] is doing today, see the [[Daily Agenda]].
 
+## Week 52: Dec 21 to Dec 27, 2026
+
+Ten trades since the last update here two weeks ago, 15.42 shares for about $67, which makes December the busiest month since October. Five went through at $4.47, and the last update is still $4.47. Three of those five were new accounts, in through the buy page. The other five went the other way: on the 16th and again on the 22nd a seller took the buy orders instead of waiting, at $4.30, $4.25 and $4.15, the lowest trade since June 4. The last two trades came on Wednesday the 23rd, and nothing has traded since. The offers today: $4.15 if you are selling, $4.47 if you are buying.
+
+The rebuilt kmikeym.com went live on December 16, and the market is staying open through the holidays. Mike is in Los Angeles through the first week of January.
+
+**Friday, Jan 1. December MIKE Numbers.** Six indicators, the last month of the year. [mike.quarterly.systems](https://mike.quarterly.systems)
+
+**Tuesday, Jan 12. [[Shareholder Poker]].** Monthly, 2nd Tuesday, 7pm PT. [RSVP](https://poker.kmikeym.com).
+
 ## Week 50: Dec 7 to Dec 13, 2026
 
 Nobody bought or sold a share this week, the first completely quiet week since this update started keeping count. The last update is still $4.47, from December 1. The offers moved instead: 107 more shares went up for sale, at $4.47, $4.59, $4.69 and $4.76. The 25 at $4.47 sit under last week's cheapest offer, so a share costs a cent less today than last Sunday without a single trade. The buy side hasn't moved a share in five weeks, about eleven shares waiting between $4.00 and $4.30, and the gap between the two sides is back to seventeen cents.
 
-Mike flew to Burbank on Friday. The next ten days are the last ten days of trading in 2026.
+Mike flew to Burbank on Friday.
 
-**Wednesday, Dec 23. Festivus and the Annual After-Action Review.** Grievances, out loud, both directions. The market closes at 5pm that evening. [kmikeym.com](https://kmikeym.com)
+**Wednesday, Dec 23. Festivus and the Annual After-Action Review.** Grievances, out loud, both directions. [kmikeym.com](https://kmikeym.com)
 
 **Friday, Jan 1. December MIKE Numbers.** Six indicators, the last month of the year. [mike.quarterly.systems](https://mike.quarterly.systems)
-
-**Monday, Jan 4. The Market Reopens.** First Monday of January, after ten days shut. [kmikeym.com](https://kmikeym.com)
 
 ## Week 49: Nov 30 to Dec 6, 2026
 
@@ -31,7 +39,7 @@ Platonic Kink [passed on Monday](https://vote.kmikeym.com/k5m/questions/184), 86
 
 **Friday, Dec 11. Mike Flies to Burbank.** Portland to Burbank, in the afternoon. See the [[Daily Agenda]].
 
-**Wednesday, Dec 23. Festivus and the Annual After-Action Review.** Grievances, out loud, both directions. The market closes that evening and reopens the first Monday of January. [kmikeym.com](https://kmikeym.com)
+**Wednesday, Dec 23. Festivus and the Annual After-Action Review.** Grievances, out loud, both directions. [kmikeym.com](https://kmikeym.com)
 
 ## Week 48: Nov 23 to 29, 2026
 
