@@ -50,17 +50,17 @@ Binary proposals on kmikeym.com, running from 2008 to 2021. Shareholders approve
 - ✗ **[[The Vasectomy Vote|Vasectomy]]** · August 2008 · **46% yes**
 
 - ✓ **[The K5M Film Council](https://kmikeym.com/questions/8)** · September 2008 · **100% yes**  
-  Creating a rotating five-person council of shareholders who would control Mike's Netflix queue, and the first test of whether KmikeyM could run committees at all. Six further votes confirmed its members, and one seat took three attempts in sixteen days, two of them running concurrently.
+  Creating a rotating five-person council of shareholders who would control Mike's Netflix queue, and the first test of whether KmikeyM could run committees at all. Six further votes confirmed its members, and one seat took three attempts in sixteen days. See [[The K5M Film Council]].
   - ✓ **[2008 Q4 K5M Film Council Position 1 Nomination](https://kmikeym.com/questions/10)** · October 2008 · **94% yes**  
     Position 1: Greg B.
   - ✓ **[2008 Q4 K5M Film Council Position 2 Nomination](https://kmikeym.com/questions/11)** · October 2008 · **94% yes**  
     Position 2: Steve S.
   - ✗ **[2009 Q1 K5M Film Council Position 1 Nomination](https://kmikeym.com/questions/22)** · January 2009 · **44% yes**  
-    Q1 2009 Position 1, first attempt: Tim & Morgan, replacing Greg B. Open from 31 December.
+    Q1 2009 Position 1, first attempt: Tim & Morgan, replacing Greg B. Open from 31 December to 5 January.
   - ✓ **[2009 Q1 K5M Film Council Position 2 Nomination](https://kmikeym.com/questions/23)** · January 2009 · **100% yes**  
     Q1 2009 Position 2: Meagan Y., replacing Steve S.
   - ✗ **[2009 Q1 K5M Film Council Position 1 Nomination](https://kmikeym.com/questions/24)** · January 2009 · **44% yes**  
-    Q1 2009 Position 1, second attempt: Greg B. returning to his own seat. Nominated and rejected on a single day, while the first vote was still open.
+    Q1 2009 Position 1, second attempt: Greg B. returning to his own seat. Nominated the afternoon the first vote closed, and rejected four days later.
   - ✓ **[2009 Q1 K5M Film Council Position 1, 3rd Nomination](https://kmikeym.com/questions/25)** · January 2009 · **100% yes**  
     Q1 2009 Position 1, third attempt: Kenichi Y., a designer at Panic living in Japan, put forward as a deliberate wildcard after the first two nominations were blocked.
 
@@ -315,7 +315,7 @@ Binary proposals on kmikeym.com, running from 2008 to 2021. Shareholders approve
 - ✓ **[Play The Piano](https://kmikeym.com/questions/107)** · January 2017 · **71% yes**
 
 - ✓ **[No More Tights](https://kmikeym.com/questions/108)** · January 2017 · **55% yes**  
-  Cutting all Marvel and DC films and television from Mike's viewing, with an exception for major Academy Award winners.
+  Cutting all Marvel and DC films and television from Mike's viewing, with an exception for major Academy Award winners. See [[The K5M Film Council]].
 
 - ✗ **[Should I Try an Android Phone?](https://kmikeym.com/questions/109)** · February 2017 · **45% yes**
 

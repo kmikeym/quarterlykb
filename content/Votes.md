@@ -39,7 +39,7 @@ The interesting part of the record is not the votes that passed. It is the ones 
 
 **The very first proposal failed.** In February 2008 shareholders were asked whether to start projects before the site was officially announced, and said no, 45% to 55%. The question was put again five months later, reworded as *"Okay, Should We Start Projects Now?"*, and passed unanimously.
 
-**One committee seat took three attempts in sixteen days.** Filling a position on the K5M Film Council in January 2009, the largest shareholder would not confirm the first nominee. A second was put up while the first vote was still running, and everyone else rejected him. Both failed at 44%. A third nominee, chosen because nobody had a reason to object to him, passed at 100%.
+**One committee seat took three attempts in sixteen days.** Filling a position on [[The K5M Film Council]] in January 2009, the largest shareholder would not confirm the first nominee. He was put up himself the afternoon that vote closed, and everyone else rejected him. Both failed at 44%. A third nominee, chosen because nobody had a reason to object to him, passed at 100%.
 
 **Shareholders have voted against Mike's own judgment about his own life.** The 2008 vasectomy proposal, which he wrote and argued for, was rejected at 46%. See [[The Vasectomy Vote]].
 

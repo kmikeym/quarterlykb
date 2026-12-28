@@ -27,6 +27,7 @@ Since 2008, [[Mike Merrill]] has sold shares of himself to the public, giving sh
 - [[Governance and Legal Structure]] -- Why it's legal, who decides what, and the continuity plan
 - [[Votes]] -- How decisions actually get made, the two kinds of vote, and where the system has jammed
 - [[List of Votes]] -- The complete public record of binding votes, 2008 to 2026
+- [[The K5M Film Council]] -- 2008: shareholders took over his Netflix queue, and one seat took three votes to fill
 - [[Misuse of Executive Power]] -- 2015: the shareholders censured Merrill, in a resolution he wrote himself
 - [[Project Bankruptcy]] -- 2018: he asked to be released from every stalled project, and was refused
 - [[Shareholder Control of Romantic Relationships]] -- Five years of shareholder authority over his personal life
