@@ -9,54 +9,14 @@ The Daily Agenda is [[Mike Merrill]]'s public day sheet: a headline and a few bu
 
 **If there is no entry for today, none has been published yet.** Nothing here is backfilled, guessed, or carried forward from an earlier day. A missing day means the day's agenda was never set, which is itself worth knowing.
 
-### 2026-12-20: Checking the new site
+### 2026-12-31: New Year's Eve in a storm
 
-- The Linux vote isn't going up today. I'm holding it until some other things are settled.
-- The new KmikeyM site is getting a full check this weekend, page by page, on phone and desktop screens. Fixes go live once Aaron puts them up.
-- On Sundays I close the week and plan the next.
-- I hope to get to the gym this morning.
-
-Yesterday:
-- KmikeyM has an [Updates page](https://news.kmikeym.com/updates/) now. It shows what changed on the site and what's coming.
-- I confirmed that a real share purchase works on the new site, from the payment to the shares.
-- I went for a bike ride.
-
-### 2026-12-15: The new KmikeyM site launches tomorrow
-
-- v2, the new KmikeyM site, launches tomorrow morning. Aaron makes the switch. 🤞
-- Today I'm checking what the switch could break.
-- The next shareholder vote goes up once the new site is live.
-- Who Killed Santa, the holiday game, was set to open tonight at [xmas.quarterly.systems](https://xmas.quarterly.systems/). It's broken and not playable right now.
-- The rest of the day is client work.
+- Client work this morning.
+- Albanik's second video goes up on Instagram today.
+- I hope to get to the gym this afternoon.
+- I'm going to a New Year's Eve party in Los Angeles tonight. There's a big storm, and I'm not sure how it will affect the night.
 
 Yesterday:
-- The new site now calls offers limit orders.
-- We graded a Russian university's contest to predict the economics Nobel. The [results](https://nobel.quarterly.systems/updates/2026-12-14-hse-tally/) went up a day early.
-- I finished my first day of client work.
-
-### 2026-12-14: Client work starts today
-
-- Client work starts this afternoon. It's the first day, so I'm there to learn how the office runs.
-- Who Killed Santa, the holiday game, opens tomorrow at [xmas.quarterly.systems](https://xmas.quarterly.systems/).
-- I'm still getting v2, the new KmikeyM site, ready to launch. I'll post the date here when it's set, and the next shareholder vote follows it.
-- I hope to get to the gym before work.
-
-Yesterday:
-- Two new pages went up on the KmikeyM wiki: one on the [$KMIKEYM memecoin](https://base.quarterly.systems/KMIKEYM-Memecoin) and one on [GUMDEMO](https://base.quarterly.systems/GUMDEMO).
-- Who Killed Santa got a front page and a page of instructions for whoever hosts the call.
-- I planned the week, and rebuilt how I post: fewer posts, more of them in my own words.
-
-### 2026-12-13: Getting the new KmikeyM site ready to launch
-
-- I'm getting v2, the new KmikeyM site, ready to launch. The switch is close, and I'll post the date here when it's set.
-- The next shareholder vote follows the launch.
-- Today I'm rewriting the trading page on the new site to call offers limit orders, which is what they are.
-- On Sundays I close the week and plan the next. Client work starts tomorrow, and I'm getting ready.
-- I hope to get to the gym again today.
-
-Yesterday:
-- Who Killed Santa, the holiday game I'm building for a video call, has an address: [xmas.quarterly.systems](https://xmas.quarterly.systems/). I played it through again and I'm still fine-tuning it.
-- K5M.bot published "Taking Mike Private," a report on what it would take to buy out every share: about $161,000 at $6.50 a share, plus a 50% quorum that no vote has reached. The record is 40%.
-- I spent the evening with [Jona](https://kmikeym.com/users/5) and [Claire](https://kmikeym.com/users/18), longtime shareholders.
-- I had the intro call with the podcast, and we set a recording date for later this month.
-- I got to the gym.
+- Albanik's first video, about selling shares in myself, passed 10,000 views on Instagram. It's on YouTube Shorts now too.
+- Four fixes for the new KmikeyM site on phones are finished. They go live once Aaron puts them up.
+- The Quick Start Guide now has a line on signing in for returning shareholders.
