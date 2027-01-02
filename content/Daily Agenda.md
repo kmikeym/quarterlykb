@@ -9,6 +9,17 @@ The Daily Agenda is [[Mike Merrill]]'s public day sheet: a headline and a few bu
 
 **If there is no entry for today, none has been published yet.** Nothing here is backfilled, guessed, or carried forward from an earlier day. A missing day means the day's agenda was never set, which is itself worth knowing.
 
+### 2027-01-02: The 2026 close
+
+- I'm posting the 2026 KmikeyM price chart today, with the year's closing price.
+- I'm doing a full review of November today.
+- I hope to get to the gym and run.
+- I'm playing Drew's new racing game, Shifty Shapes Race.
+
+Yesterday:
+- The first season of the health markets ended, and the results went to the five people who bet. A new season is open through January.
+- My ideas ledger got four new candidates. It holds 46 now.
+
 ### 2026-12-31: New Year's Eve in a storm
 
 - Client work this morning.
